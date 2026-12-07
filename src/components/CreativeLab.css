@@ -1,0 +1,208 @@
+.creative-lab-section {
+  position: relative;
+  z-index: 2;
+}
+
+.lab-shell {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 3rem);
+  overflow: hidden;
+  border: 1px solid rgba(139, 92, 246, 0.28);
+}
+
+.lab-animated-gradient {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  opacity: 0.4;
+  filter: blur(70px);
+  transition: background 0.6s ease;
+}
+
+.lab-animated-gradient.palette-violet {
+  background: radial-gradient(circle at 75% 40%, rgba(139, 92, 246, 0.35), transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(6, 182, 212, 0.2), transparent 50%);
+}
+
+.lab-animated-gradient.palette-blue {
+  background: radial-gradient(circle at 75% 40%, rgba(59, 130, 246, 0.38), transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.2), transparent 50%);
+}
+
+.lab-animated-gradient.palette-cyan {
+  background: radial-gradient(circle at 75% 40%, rgba(34, 211, 238, 0.36), transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.22), transparent 50%);
+}
+
+.lab-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(1.75rem, 3.5vw, 3rem);
+  align-items: center;
+}
+
+.lab-lead {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.lab-mode-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.65rem;
+}
+
+.lab-mode-card {
+  text-align: left;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: rgba(8, 10, 22, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lab-mode-card:hover,
+.lab-mode-card.is-active {
+  background: rgba(18, 22, 46, 0.85);
+  border-color: rgba(34, 211, 238, 0.55);
+  box-shadow: 0 10px 28px rgba(6, 182, 212, 0.14);
+}
+
+.lab-mode-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.28rem;
+  color: #ffffff;
+}
+
+.lab-mode-title {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.lab-mode-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.lab-palette-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.lab-palette-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.lab-palette-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.palette-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(10, 12, 24, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.palette-pill.is-active,
+.palette-pill:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.palette-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.lab-viewport-frame {
+  position: relative;
+  border-radius: 20px;
+  background: rgba(4, 5, 12, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.lab-hud-top,
+.lab-hud-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  border-color: rgba(255, 255, 255, 0.07);
+}
+
+.lab-hud-top {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.lab-hud-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.hud-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--neon-cyan-bright);
+}
+
+.lab-canvas-wrap {
+  height: 360px;
+  width: 100%;
+}
+
+.lab-fallback {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 960px) {
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-canvas-wrap {
+    height: 300px;
+  }
+}

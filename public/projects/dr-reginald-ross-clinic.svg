@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dr-bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="100%" stop-color="#0c1428"/>
+    </linearGradient>
+    <linearGradient id="dr-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#dr-bg)"/>
+  <rect x="28" y="24" width="744" height="452" rx="18" fill="#080e1c" stroke="#1f3152" stroke-width="1.5"/>
+  <rect x="28" y="24" width="744" height="42" rx="18" fill="#0f182e"/>
+  <circle cx="56" cy="45" r="5.5" fill="#ef4444" fill-opacity="0.7"/>
+  <circle cx="76" cy="45" r="5.5" fill="#eab308" fill-opacity="0.7"/>
+  <circle cx="96" cy="45" r="5.5" fill="#22c55e" fill-opacity="0.7"/>
+  <rect x="220" y="34" width="360" height="22" rx="11" fill="#070c18" stroke="#1e2f4f"/>
+  <text x="400" y="49" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">PREVIEW MOCKUP • DR REGINALD ROSS CLINIC</text>
+  <!-- Header -->
+  <text x="64" y="98" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="14" letter-spacing="1">DR REGINALD ROSS <tspan fill="#38bdf8">CLINIC</tspan></text>
+  <rect x="580" y="80" width="156" height="24" rx="12" fill="url(#dr-accent)"/>
+  <text x="658" y="96" fill="#040812" font-family="sans-serif" font-weight="700" font-size="9.5" text-anchor="middle">BOOK CONSULTATION</text>
+  <!-- Hero Card -->
+  <rect x="64" y="126" width="420" height="178" rx="16" fill="#0f172a" stroke="#1e3557"/>
+  <text x="90" y="164" fill="#22d3ee" font-family="monospace" font-size="10.5" letter-spacing="2">COMPASSIONATE MEDICAL CARE</text>
+  <text x="90" y="198" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="24">MODERN PATIENT</text>
+  <text x="90" y="228" fill="#38bdf8" font-family="sans-serif" font-weight="800" font-size="24">HEALTHCARE PORTAL</text>
+  <rect x="90" y="248" width="260" height="7" rx="3.5" fill="#475569"/>
+  <rect x="90" y="264" width="190" height="7" rx="3.5" fill="#334155"/>
+  <!-- Medical Pulse Visual -->
+  <rect x="504" y="126" width="232" height="178" rx="16" fill="#0e1830" stroke="#254270"/>
+  <rect x="598" y="164" width="44" height="44" rx="12" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee"/>
+  <path d="M620 175 V197 M609 186 H631" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <path d="M530 245 H568 L582 222 L598 265 L616 230 L632 245 H710" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom Care Pillars -->
+  <rect x="64" y="324" width="212" height="122" rx="14" fill="#0d1527" stroke="#1e2f4f"/>
+  <text x="84" y="362" fill="#22d3ee" font-family="sans-serif" font-weight="700" font-size="13">Primary Care</text>
+  <rect x="84" y="380" width="160" height="7" rx="3.5" fill="#475569"/>
+  <rect x="84" y="396" width="120" height="7" rx="3.5" fill="#334155"/>
+  <rect x="294" y="324" width="212" height="122" rx="14" fill="#0d1527" stroke="#1e2f4f"/>
+  <text x="314" y="362" fill="#a855f7" font-family="sans-serif" font-weight="700" font-size="13">Diagnostics &amp; Care</text>
+  <rect x="314" y="380" width="160" height="7" rx="3.5" fill="#475569"/>
+  <rect x="314" y="396" width="120" height="7" rx="3.5" fill="#334155"/>
+  <rect x="524" y="324" width="212" height="122" rx="14" fill="#0d1527" stroke="#1e2f4f"/>
+  <text x="544" y="362" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="13">Clinic Hours &amp; Info</text>
+  <rect x="544" y="380" width="160" height="7" rx="3.5" fill="#475569"/>
+  <rect x="544" y="396" width="120" height="7" rx="3.5" fill="#334155"/>
+</svg>
